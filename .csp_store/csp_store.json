@@ -1,0 +1,1 @@
+{"csp_spec":"0.19.0","curator":{"uri":"github.com/craftsharingprotocol"},"description":"Demo CSP store for the Craft Sharing Protocol.","guidelines":"Demo and example crafts only. Do not publish customer data, credentials or other confidential material.","name":"csp-demo-store","tags":["demo","example"],"uri":"csp+https://github.com/craftsharingprotocol/csp-demo-store"}
